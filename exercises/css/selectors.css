@@ -1,0 +1,48 @@
+/* =========================================================
+   Part 2 – Selector Gym solutions
+   The practical asks you to test ONE challenge at a time.
+   All solutions are included below. To isolate one challenge during
+   testing, temporarily comment out the other rules.
+   ========================================================= */
+
+/* S1 – All paragraphs: type selector. */
+p { background-color: yellow; }
+
+/* S2 – Elements with class intro: class selector. */
+.intro { background-color: yellow; }
+
+/* S3 – One element carrying BOTH classes on itself. */
+.intro.highlight { background-color: yellow; }
+
+/* S4 – Only paragraph P6, identified by its id. */
+#special { background-color: yellow; }
+
+/* S5 – Only list items with class highlight, not paragraph P3. */
+li.highlight { background-color: yellow; }
+
+/* S6 – Nested list item L3a. */
+li li { background-color: yellow; }
+
+/* S7 – Paragraph immediately following an h2. */
+h2 + p { background-color: yellow; }
+
+/* S8 – Every paragraph sibling after an h2 at the same level. */
+h2 ~ p { background-color: yellow; }
+
+/* S9 – Links whose href begins with https. */
+a[href^="https"] { background-color: yellow; }
+
+/* S10 – Links whose href ends with .pdf. */
+a[href$=".pdf"] { background-color: yellow; }
+
+/* S11 – The email input only. */
+input[type="email"] { background-color: yellow; }
+
+/* S12 – Disabled inputs only. */
+input:disabled { background-color: yellow; }
+
+/* S13 – First list item in each list. */
+li:first-child { background-color: yellow; }
+
+/* S14 – Both h2 headings and paragraph P6 in one grouped rule. */
+h2, #special { background-color: yellow; }
